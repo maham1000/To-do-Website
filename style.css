@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg,#fbc2eb,#a6c1ee);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== TOP WEBSITE HEADER ===== */
+.top-header {
+position: fixed;
+ top: 0;
+ left: 0;
+ right: 0;
+ flex-direction: row;
+  width: 100%;
+  background: #4b47c5;
+  padding: 15px 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Header inner content */
+.header-content {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Title */
+.top-header h1 {
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 1px;
+  padding-top: 15px;
+}
+
+/* By text */
+.by-text {
+  color: #e0e0e0;
+  font-size: 14px;
+  font-style: italic;
+}
+
+/* Push content down (important) */
+.main-wrapper {
+  margin-top: 40px;
+}
+
+/* Responsive header */
+@media (max-width: 600px) {
+  .header-content {
+    flex-direction: row;
+    gap: 5px;
+  }
+
+  .top-header h1 {
+    font-size: 20px;
+  }
+}
+
+.app{
+    background: white;
+    width: 90%;
+    max-width: 700px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+.input-area{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input{
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+button{
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #6c63ff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #554ee6;
+}
+
+.boxes{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.box{
+    flex: 1;
+    min-width: 250px;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.todo{
+    background: #fff3cd;
+}
+
+.done{
+    background: #d4edda;
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+ul{
+    list-style: none;
+}
+
+li{
+    background: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+li button{
+    padding: 5px 8px;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+li button:first-child{
+    background: #ff4d4d;
+}
+
+li button:last-child{
+    background: #28a745;
+}
+
+/* 📱 Responsive */
+@media(max-width:600px){
+    .boxes{
+        flex-direction: column;
+    }
+}
